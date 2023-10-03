@@ -3,12 +3,11 @@
 
 - 종길
 
-영상밖에 보지 못했다..
-추가 공부 필요한 상태...
+다시 새로운 상태에서 시작..
 
-npm login -> npm publish
+vite + typescript + tailwindcss 환경!
 
-- [Creating a Component Library Fast🚀(using Vite's library mode)](https://dev.to/receter/how-to-create-a-react-component-library-using-vites-library-mode-4lma)
+- [serif-ui-components](https://github.com/serifcolakel/serif-ui-components)
+- [DOCUMENTATION](https://github.com/serifcolakel/serif-ui-components/blob/main/DOCUMENTATION.md)
 
-- [How To Create And Publish Your First NPM Package](https://www.youtube.com/watch?v=J4b_T-qH3BY)
-- [Build And Publish A React Component Library](https://www.youtube.com/watch?v=hf6Z8OZanec)
+설정 관련 내용 추가하기..
