@@ -329,7 +329,7 @@ yarn add off-design-system
 여기서 만들어진 `index.css`를 사용하기 위해 프로젝트에 추가하는 코드가 필요하다.
 
 ```
-import 'serif-ui-components/dist/index.css'
+import 'off-design-ststem/dist/index.css'
 ```
 
 이제 다음과 같이 사용할 수 있다.
