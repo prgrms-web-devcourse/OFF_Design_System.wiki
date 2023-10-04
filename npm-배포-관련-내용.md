@@ -336,10 +336,12 @@ import 'serif-ui-components/dist/index.css'
 
 ![화면 기록 2023-10-04 오후 4 05 45](https://github.com/prgrms-web-devcourse/OFF_Design_System/assets/79239852/eed4cd41-20c7-4183-8f85-f16955aa442c)
 
+현재 작업은 정말 기본적인 라이브러리 배포와 관련된 내용임을 참고하시길...
+빠르게 만들어봤으니 점점 그럴듯한 라이브러리로 만들어나가자..! 😇
+
 ## 참고 문서
 
 - [serif-ui-components](https://github.com/serifcolakel/serif-ui-components)
 - [DOCUMENTATION](https://github.com/serifcolakel/serif-ui-components/blob/main/DOCUMENTATION.md)
 - [Library Mode](https://vitejs.dev/guide/build.html#library-mode)
 - [Build Options](https://vitejs.dev/config/build-options.html#build-options)
-
