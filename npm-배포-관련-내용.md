@@ -121,6 +121,7 @@ export default defineConfig({
 
 이제 라이브러리에 대한 설정이 본격적으로 필요하다.
 우선 코드는 다음과 같다.
+타입 관련 에러가 뜨는 경우 `@types/node`를 설치해주자.
 
 ```ts
 import { defineConfig } from "vite";
