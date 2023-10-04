@@ -1,22 +1,8 @@
-- 범진
-
-
-- 종길
-
-다시 새로운 상태에서 시작..
-
-vite + typescript + tailwindcss 환경!
-
-```tsx
-import "off-design-system/dist/index.css";
-```
-
-- [serif-ui-components](https://github.com/serifcolakel/serif-ui-components)
-- [DOCUMENTATION](https://github.com/serifcolakel/serif-ui-components/blob/main/DOCUMENTATION.md)
-
-설정 관련 내용 추가하기..
+# 컴포넌트 라이브러리 만들어보기
 
 해당 글은 Vite+Typescript+TailwindCSS 환경에서 npm에 배포하는 과정을 담고 있습니다.
+
+## 기본 환경 세팅
 
 Vite와 관련된 기본 세팅부터 시작하자.
 관련 명령어를 실행한다.
@@ -77,6 +63,8 @@ const preview: Preview = {
 ```
 
 여기까지 진행했으면 기본적인 프로젝트 세팅은 끝난 것이다.
+
+## npm 배포 관련 작업
 
 이제부터 `npm` 배포와 관련된 작업을 진행하자.
 
@@ -346,4 +334,11 @@ import 'serif-ui-components/dist/index.css'
 이제 다음과 같이 사용할 수 있다.
 
 ![화면 기록 2023-10-04 오후 4 05 45](https://github.com/prgrms-web-devcourse/OFF_Design_System/assets/79239852/eed4cd41-20c7-4183-8f85-f16955aa442c)
+
+## 참고 문서
+
+- [serif-ui-components](https://github.com/serifcolakel/serif-ui-components)
+- [DOCUMENTATION](https://github.com/serifcolakel/serif-ui-components/blob/main/DOCUMENTATION.md)
+- [Library Mode](https://vitejs.dev/guide/build.html#library-mode)
+- [Build Options](https://vitejs.dev/config/build-options.html#build-options)
 
